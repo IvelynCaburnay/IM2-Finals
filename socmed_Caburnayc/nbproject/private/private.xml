@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/index.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/db/dbconnect.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/models/signup_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/views/header.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/views/res/style.css</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/views/footer.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/login.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/models/login_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/models/logout_account.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/models/add_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/models/load_user_post.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/profile.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/timeline.php</file>
+            <file>file:/C:/xampp/htdocs/socmed_Caburnayc/models/load_timeline.php</file>
+        </group>
+    </open-files>
+</project-private>
